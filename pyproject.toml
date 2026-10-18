@@ -4,11 +4,11 @@ build-backend = "hatchling.build"
 
 [project]
 name = "deconnected"
-version = "0.6.2"
+version = "0.6.3"
 description = "Cross-layer dependency correlation and safe refactoring planner for applications."
 readme = "README.md"
 requires-python = ">=3.10"
-license = "Apache-2.0"
+license = {text = "Apache-2.0"}
 dependencies = [
   "click>=8.1",
   "networkx>=3.2",
